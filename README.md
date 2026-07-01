@@ -28,7 +28,7 @@ Building upon foundational classification techniques, this project implements an
 
 ## How to Run
 
-1. Open the `.ipynb` notebook file directly in Google Colab.
-2. Initialize the computational environment by running the prerequisite setup blocks.
-3. When prompted by `files.upload()`, upload your project dataset file.
-4. Execute the cells sequentially to observe the pipeline steps, visualizations, and comparative metrics outputs.
+1. Open the `.ipynb` notebook file in Google Colab.
+2. Run the first cell to initialize the environment.
+3. When prompted by `files.upload()`, upload the dataset file provided in this repository.
+4. Run the remaining cells sequentially to view the data analysis and model outputs.
