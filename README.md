@@ -5,6 +5,16 @@ An advanced machine learning and data engineering project developed in Google Co
 ## Project Overview
 Building upon foundational classification techniques, this project implements an advanced comparative framework. The core objective is to analyze the underlying patterns within the dataset, manage predictive features, and directly compare how a robust Random Forest model stacks up against a state-of-the-art Gradient Boosting tree (XGBoost) in terms of accuracy, precision, and generalization capability.
 
+## Dataset & Domain Focus
+The dataset used in this pipeline is the **Teen Phone Addiction Dataset** (`teen_phone_addiction_dataset.csv`). This dataset captures critical behavioral, psychological, and lifestyle metrics designed to analyze and predict smartphone dependency and addiction levels among teenagers.
+
+The analytical focus involves a classification task to identify levels of user dependency and evaluate the behavioral impact of screen-time habits.
+
+### Key Feature Attributes Include:
+* **Usage Metrics:** Daily screen time, social media app usage, and notification frequency.
+* **Behavioral & Psychological Indicators:** Sleep disturbance patterns, anxiety levels related to phone absence, and self-reported attention span metrics.
+* **Demographics & Environment:** Age, academic performance indicators, and parental control settings.
+
 ## Technologies & Libraries Used
 * **Environment:** Google Colab
 * **Data Core:** Pandas, NumPy
